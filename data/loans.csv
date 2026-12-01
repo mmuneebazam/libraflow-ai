@@ -1,0 +1,5 @@
+loan_id,patron_name,patron_email,book_title,due_date,days_overdue,past_genres
+LN-101,Ayesha Khan,ayesha.khan@example.com,Hands-On AI Agents,2026-11-15,16,Computer Science & AI|Productivity
+LN-102,Bilal Ahmed,bilal.ahmed@example.com,Atomic Habits,2026-11-24,7,Self-Development|History
+LN-103,Zara Malik,zara.malik@example.com,Project Hail Mary,2026-11-29,2,Fiction|Computer Science & AI
+LN-104,Omar Tariq,omar.tariq@example.com,Sapiens: A Brief History of Humankind,2026-12-05,0,History|Self-Development
