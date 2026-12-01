@@ -1,0 +1,13 @@
+[project]
+name = "libraflow-ai"
+version = "1.0.0"
+description = "A lightweight multi-agent workflow for library cataloging, overdue triage, and book recommendations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Muneeb Azam" }]
+keywords = ["python", "ai-agents", "library-management", "automation"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
