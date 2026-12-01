@@ -4,7 +4,7 @@
 
 LibraFlow AI demonstrates how specialized AI agents can support routine library operations: enriching book catalog records, triaging overdue loans, drafting reminder emails, and recommending books that are currently available.
 
-![LibraFlow AI architecture](assets/libraflow-architecture.png)
+![LibraFlow AI architecture](assets/libraflow-architecture.svg)
 
 ## What it does
 
@@ -31,7 +31,7 @@ Open `output/library_report.html` in a browser after the run.
 
 ## Live LLM mode
 
-Set the API key in your shell. Do not commit secrets or place real patron data in a public repository.
+Set the API key in your shell. Never commit secrets or real patron data to a public repository.
 
 PowerShell:
 
@@ -71,27 +71,19 @@ See `data/books.csv` and `data/loans.csv` for the expected CSV columns and synth
 
 ```text
 libraflow-ai/
-├── .github/workflows/       # Continuous integration
-├── assets/                  # Project architecture visual
-├── data/                    # Synthetic example CSV files
-├── docs/                    # Architecture and operational notes
-├── libraflow/
-│   ├── models.py            # Dataclasses for books, loans, and results
-│   ├── llm.py               # OpenAI-compatible LLM client
-│   ├── catalog_agent.py     # Automated catalog enrichment
-│   ├── overdue_agent.py     # Fine calculation and reminder drafts
-│   ├── recommendation_agent.py # Personalized book recommendations
-│   └── pipeline.py          # Input loading, orchestration, and exports
-├── output/                  # Generated files (ignored by Git)
-├── tests/                   # Standard-library unit tests
-├── main.py                  # Command-line entry point
-├── .env.example             # Optional environment variable template
-└── requirements.txt         # No external dependencies
+├── .github/workflows/          # Continuous integration
+├── assets/                     # Architecture visual
+├── data/                       # Synthetic example CSV files
+├── docs/                       # Architecture and data dictionary
+├── libraflow/                  # Three agents, models, LLM client, pipeline
+├── output/                     # Generated files (ignored by Git)
+├── tests/                      # Standard-library unit tests
+├── main.py                     # Command-line entry point
+├── .env.example                # Optional environment variable template
+└── requirements.txt            # No external dependencies
 ```
 
 ## Tests
-
-Run the standard-library test suite:
 
 ```bash
 python -m unittest discover -s tests -v

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b3b"/></linearGradient><linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#083b50"/><stop offset="1" stop-color="#071c2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1400" height="820" rx="28" fill="url(#bg)"/>
+<g fill="none" stroke="#1b5970" opacity=".6"><path d="M0 120H1400M0 700H1400M100 0V820M1300 0V820"/></g>
+<text x="90" y="112" fill="#67e8f9" font-family="Arial,sans-serif" font-size="64" font-weight="700">LibraFlow AI</text>
+<text x="94" y="160" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="28">Autonomous Library Management · Multi-Agent Workflow</text>
+<g filter="url(#glow)" font-family="Arial,sans-serif">
+<rect x="70" y="250" width="360" height="340" rx="26" fill="url(#cyan)" stroke="#67e8f9" stroke-width="3"/>
+<circle cx="125" cy="310" r="29" fill="#083b50" stroke="#67e8f9" stroke-width="3"/><text x="125" y="320" text-anchor="middle" fill="#67e8f9" font-size="30" font-weight="bold">1</text>
+<text x="250" y="322" text-anchor="middle" fill="#f8fafc" font-size="32" font-weight="bold">Auto-Catalog</text>
+<text x="250" y="365" text-anchor="middle" fill="#67e8f9" font-size="23">Genre · Dewey · Reading Level</text>
+<text x="250" y="430" text-anchor="middle" fill="#cbd5e1" font-size="21">Enriches book metadata</text><text x="250" y="466" text-anchor="middle" fill="#cbd5e1" font-size="21">and creates concise summaries</text>
+<rect x="520" y="250" width="360" height="340" rx="26" fill="#2b1b0d" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="575" cy="310" r="29" fill="#4b2b0b" stroke="#fbbf24" stroke-width="3"/><text x="575" y="320" text-anchor="middle" fill="#fbbf24" font-size="30" font-weight="bold">2</text>
+<text x="700" y="322" text-anchor="middle" fill="#fff7ed" font-size="32" font-weight="bold">Overdue &amp; Fine</text>
+<text x="700" y="365" text-anchor="middle" fill="#fbbf24" font-size="23">Triage · Calculate · Draft</text>
+<text x="700" y="430" text-anchor="middle" fill="#e7e5e4" font-size="21">Detects overdue loans</text><text x="700" y="466" text-anchor="middle" fill="#e7e5e4" font-size="21">and drafts polite reminders</text>
+<rect x="970" y="250" width="360" height="340" rx="26" fill="#082c28" stroke="#6ee7b7" stroke-width="3"/>
+<circle cx="1025" cy="310" r="29" fill="#064e3b" stroke="#6ee7b7" stroke-width="3"/><text x="1025" y="320" text-anchor="middle" fill="#6ee7b7" font-size="30" font-weight="bold">3</text>
+<text x="1150" y="322" text-anchor="middle" fill="#ecfdf5" font-size="32" font-weight="bold">Book Curator</text>
+<text x="1150" y="365" text-anchor="middle" fill="#6ee7b7" font-size="23">Interests · History · Availability</text>
+<text x="1150" y="430" text-anchor="middle" fill="#d1fae5" font-size="21">Finds relevant available books</text><text x="1150" y="466" text-anchor="middle" fill="#d1fae5" font-size="21">for each library patron</text>
+<path d="M435 420H505M485 400L505 420L485 440" stroke="#fbbf24" stroke-width="6" fill="none"/><path d="M885 420H955M935 400L955 420L935 440" stroke="#6ee7b7" stroke-width="6" fill="none"/>
+</g>
+<rect x="110" y="650" width="1180" height="90" rx="22" fill="#071c2b" stroke="#38bdf8" stroke-width="2"/>
+<text x="700" y="705" text-anchor="middle" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="27">Python Pipeline  ·  JSON Catalog  ·  CSV Reminders  ·  HTML Dashboard</text>
+<text x="700" y="785" text-anchor="middle" fill="#67e8f9" font-family="Arial,sans-serif" font-size="19">DEMO MODE AVAILABLE · OPENAI-COMPATIBLE LLM SUPPORT</text>
+</g></svg>
